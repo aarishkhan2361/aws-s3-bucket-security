@@ -1,0 +1,23 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "DenyEveryoneExceptApprovedPrincipals",
+      "Effect": "Deny",
+      "Principal": "*",
+      "Action": "s3:*",
+      "Resource": [
+        "arn:aws:s3:::YOUR-BUCKET-NAME",
+        "arn:aws:s3:::YOUR-BUCKET-NAME/*"
+      ],
+      "Condition": {
+        "StringNotLike": {
+          "aws:PrincipalArn": [
+            "arn:aws:iam::YOUR-ACCOUNT-ID:role/AppS3SecureRole",
+            "arn:aws:iam::YOUR-ACCOUNT-ID:user/YOUR-ADMIN-USER"
+          ]
+        }
+      }
+    }
+  ]
+}

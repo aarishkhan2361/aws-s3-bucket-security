@@ -1,0 +1,3 @@
+aws_region      = "ap-south-1"
+bucket_name     = "my-secure-s3-demo-2026-xyz"
+log_bucket_name = "my-secure-s3-demo-2026-xyz-logs"
