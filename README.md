@@ -93,7 +93,6 @@ A layered ("defense in depth") design for the bucket:
 4. **Data protection layer:** versioning, plus lifecycle rules, Object Lock, and replication as extensions.
 5. **Sharing layer:** time-limited pre-signed URLs instead of public access.
 6. **Audit layer:** server access logs and CloudTrail data events.
-7. **Automation layer (optional):** the same design as Terraform.
 
 ---
 
